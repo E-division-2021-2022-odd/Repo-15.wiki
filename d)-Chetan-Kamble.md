@@ -1,1 +1,3 @@
-..
+SL.no|Name|Mechanical or electronic components|Mechanism|Link|
+|-----|-----|---------------|------|----|
+1| Arduino robotic arm|2MG996R motors, 3SG90 Engine, 5 buttons ,10k resistors , 3 potentiometers , 2 leds , resistors 200,4AA batteries ,wires| This Arduino Robotic Arm can be controlled by four Potentiometer attached to it, each potentiometer is used to control each servo. You can move these servos by rotating the pots to pick some object, with some practice you can easily pick and move the object from one place to another.|https://youtu.be/y192Qk7teqQ|
