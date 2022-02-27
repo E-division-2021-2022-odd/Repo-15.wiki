@@ -8,7 +8,7 @@
 ## Flow chart(Storage Unit)
 ![Screenshot (120](https://user-images.githubusercontent.com/97434849/155886427-9ebd00d3-5aa7-4b9b-a06c-ecd8dd2fe668.png)
 
-## BILL OF MATERIALS(BOM)
+## BILL OF MATERIALS(BOM) Storage Unit
 |SL.NO|PRODUCT|QUANTITY|FABRICATION|PRISE|
 |----|----|----|----|-----|
 |01|Arduino Mega 2560|01|Not Required|1200|
