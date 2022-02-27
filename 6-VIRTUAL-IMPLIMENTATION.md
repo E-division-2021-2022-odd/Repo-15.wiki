@@ -5,7 +5,7 @@
 ## CIRCUIT DIAGRAM(STORAGE UNIT)
 ![Screenshot (10)](https://user-images.githubusercontent.com/97434849/155853652-aca19efd-1cf5-4c93-ba01-cf5e6e7eee06.png)
 
-## Flow chart
+## Flow chart(Storage Unit)
 ![Screenshot (120](https://user-images.githubusercontent.com/97434849/155886427-9ebd00d3-5aa7-4b9b-a06c-ecd8dd2fe668.png)
 
 
