@@ -39,6 +39,7 @@
 |03|Bread Board|01|80|
 |04|LED|01|10|
 |05|RFID scanner|01|119|
+|total|||1460|
 
 
 
