@@ -22,10 +22,7 @@
 |09|GEAES(spur)|03|Not Required|50|
 |TOTAL PRISE||||₹1636|
 
-##Security
-
-
-
+## Security
 ## CIRCUIT DIAGRAM
 ![How to wire Basic Red LED 5mm, RFID Card Reader - RC522, IR Obstacle Avoidance sensor to Arduino Mega - Google Chrome 01-03-2022 17_15_46](https://user-images.githubusercontent.com/97434787/156166234-de2388b6-2663-42bd-8a70-920f0d054986.png)
 
