@@ -54,7 +54,8 @@
 |02|IR Sensor|01|51|
 |03|Bread Board|01|80|
 |04|LED|03|30|
-|05|RFID scanner|01|1191|
+|05||||
+|06||||
 |total|||    |
 
 
