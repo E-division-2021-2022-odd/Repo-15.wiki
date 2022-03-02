@@ -1,5 +1,5 @@
 ## 3D Modeling
-## Storage Unit
+## 6.1 Storage Unit
 ![Screenshot 7](https://user-images.githubusercontent.com/97434849/155852688-3e24e68c-a747-4b73-add6-8d3d61a224ad.png)
 
 ## CIRCUIT DIAGRAM
@@ -22,7 +22,7 @@
 |09|GEAES(spur)|03|Not Required|50|
 |TOTAL PRISE||||₹1636|
 
-## Security
+## 6.2 Security
 ## CIRCUIT DIAGRAM
 ![How to wire Basic Red LED 5mm, RFID Card Reader - RC522, IR Obstacle Avoidance sensor to Arduino Mega - Google Chrome 01-03-2022 17_15_46](https://user-images.githubusercontent.com/97434787/156166234-de2388b6-2663-42bd-8a70-920f0d054986.png)
 
@@ -40,7 +40,7 @@
 |05|RFID scanner|01|119|
 |total|||1460|
 
-## INDICATION
+##6.3 INDICATION
 
 
 ## CIRCUIT DIAGRAM
@@ -59,7 +59,7 @@
 |total|||    |
 
 
-## DISPENSING UNIT
+##6.4 DISPENSING UNIT
 
 ## CIRCUIT DIAGRAM
 
