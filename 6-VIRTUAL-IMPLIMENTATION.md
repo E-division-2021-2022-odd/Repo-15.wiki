@@ -44,6 +44,8 @@
 
 
 ## CIRCUIT DIAGRAM
+![1646244587753](https://user-images.githubusercontent.com/97434787/156423649-18c954ee-5dd9-4a33-a311-01aaeb94f124.jpg)
+
 
 ## FLOW CHART
 
@@ -54,9 +56,9 @@
 |02|IR Sensor|01|51|
 |03|Bread Board|01|80|
 |04|LED|03|30|
-|05||||
-|06||||
-|total|||    |
+|05|LCD Display 20*4 i2C|01|249|
+|06|Piezo Buzzer|01|69|
+|total|||1679|
 
 
 ## 6.4 DISPENSING UNIT
