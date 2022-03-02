@@ -40,7 +40,7 @@
 |05|RFID scanner|01|119|
 |total|||1460|
 
-##6.3 INDICATION
+## 6.3 INDICATION
 
 
 ## CIRCUIT DIAGRAM
