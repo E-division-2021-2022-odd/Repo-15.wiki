@@ -59,7 +59,7 @@
 |total|||    |
 
 
-##6.4 DISPENSING UNIT
+## 6.4 DISPENSING UNIT
 
 ## CIRCUIT DIAGRAM
 
