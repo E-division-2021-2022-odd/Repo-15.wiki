@@ -40,6 +40,22 @@
 |05|RFID scanner|01|119|
 |total|||1460|
 
+## INDICATION
+
+
+## CIRCUIT DAIGRAM
+
+## FLOW CHART
+
+## BILL OF MATERIALS
+|SL.NO|PRODUCT|QUANTITY|PRICE|
+|----|-------|--------|-----|
+|01|Arduino Mega 2560|01|1200|
+|02|IR Sensor|01|51|
+|03|Bread Board|01|80|
+|04|LED|03|30|
+|05|RFID scanner|01|1191|
+|total|||    |
 
 
 
