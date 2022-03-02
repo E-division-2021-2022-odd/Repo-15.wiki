@@ -66,5 +66,7 @@
 ## FLOW CHART
 
 ## BILL OF MATERIALS
-
+|SL.NO|PRODUCT|QUANTITY|FABRICATION|PRICE|
+|----|----|----|----|-----|
+|01|
 
