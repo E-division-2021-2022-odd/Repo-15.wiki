@@ -27,6 +27,8 @@
 ![How to wire Basic Red LED 5mm, RFID Card Reader - RC522, IR Obstacle Avoidance sensor to Arduino Mega - Google Chrome 01-03-2022 17_15_46](https://user-images.githubusercontent.com/97434787/156166234-de2388b6-2663-42bd-8a70-920f0d054986.png)
 
 ## FLOW CHART
+![1646237510219](https://user-images.githubusercontent.com/97434787/156401567-efad7ca8-57a2-48bf-90d5-b8b6744f7c83.jpg)
+
 
 ## BILL OF MATERIALS
 |SL.NO|PRODUCT|QUANTITY|PRICE|
